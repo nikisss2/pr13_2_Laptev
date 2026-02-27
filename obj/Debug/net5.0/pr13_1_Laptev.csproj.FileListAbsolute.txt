@@ -1,0 +1,16 @@
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\bin\Debug\net5.0\pr13_1_Laptev.exe
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\bin\Debug\net5.0\pr13_1_Laptev.deps.json
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\bin\Debug\net5.0\pr13_1_Laptev.runtimeconfig.json
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\bin\Debug\net5.0\pr13_1_Laptev.runtimeconfig.dev.json
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\bin\Debug\net5.0\pr13_1_Laptev.dll
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\bin\Debug\net5.0\ref\pr13_1_Laptev.dll
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\bin\Debug\net5.0\pr13_1_Laptev.pdb
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\obj\Debug\net5.0\pr13_1_Laptev.csproj.AssemblyReference.cache
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\obj\Debug\net5.0\pr13_1_Laptev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\obj\Debug\net5.0\pr13_1_Laptev.AssemblyInfoInputs.cache
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\obj\Debug\net5.0\pr13_1_Laptev.AssemblyInfo.cs
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\obj\Debug\net5.0\pr13_1_Laptev.csproj.CoreCompileInputs.cache
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\obj\Debug\net5.0\pr13_1_Laptev.dll
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\obj\Debug\net5.0\ref\pr13_1_Laptev.dll
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\obj\Debug\net5.0\pr13_1_Laptev.pdb
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr13_1_Laptev\obj\Debug\net5.0\pr13_1_Laptev.genruntimeconfig.cache
